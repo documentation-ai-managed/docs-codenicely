@@ -1,0 +1,100 @@
+---
+title: Introduction to CodeNicely
+description: Discover CodeNicely, a software development company specializing in end-to-end solutions for startups, from wireframing and prototyping to full product development and launch support.
+---
+
+## Overview
+
+CodeNicely empowers entrepreneurs and startups by providing comprehensive software development services. You get end-to-end support, from initial wireframing and prototyping to full-scale product development and launch. Our mission focuses on turning your ideas into scalable realities, while our vision builds a world where every startup succeeds through reliable tech partnerships.
+
+We target bootstrapped founders, early-stage teams, and growth-focused companies needing agile development without the overhead of in-house teams.
+
+<Callout kind="info">
+  CodeNicely handles the technical heavy lifting so you focus on your business vision.
+</Callout>
+
+## Key Services
+
+Explore our core offerings designed specifically for startups.
+
+<Columns cols={3}>
+  <Card title="Wireframing & Design" icon="layout" href="/services/design">
+    Create user-centered wireframes and prototypes to validate ideas quickly.
+  </Card>
+  <Card title="Full-Stack Development" icon="code" href="/services/development">
+    Build robust, scalable applications using modern tech stacks like React, Node.js, and cloud services.
+  </Card>
+  <Card title="Launch & Support" icon="rocket" href="/services/launch">
+    Deploy your product seamlessly and get ongoing maintenance for sustained growth.
+  </Card>
+</Columns>
+
+## Benefits of Partnering with Us
+
+Partnering with CodeNicely accelerates your time-to-market by up to 40%. You benefit from:
+
+- Dedicated teams tailored to your startup's stage
+- Transparent pricing with no hidden fees
+- Proven track record with 50+ successful launches
+
+<Callout kind="tip">
+  Startups partnering with us report 3x faster iterations compared to traditional agencies.
+</Callout>
+
+## Your Journey Starts Here
+
+Follow these steps to kick off your project:
+
+<Steps>
+  <Step title="Share Your Idea" icon="lightbulb">
+    Schedule a free consultation via our dashboard.
+  </Step>
+  <Step title="Prototype & Validate">
+    Review wireframes and iterate based on feedback.
+  </Step>
+  <Step title="Develop & Launch" icon="rocket">
+    Watch your MVP come to life and go live.
+  </Step>
+</Steps>
+
+## Quick API Integration Example
+
+Access your project dashboard programmatically.
+
+<CodeGroup tabs="JavaScript,Python">
+  ```javascript
+  const response = await fetch('https://api.example.com/v1/projects', {
+    headers: {
+      'Authorization': `Bearer ${YOUR_API_KEY}`
+    }
+  });
+  const projects = await response.json();
+  console.log(projects);
+  ```
+  ```python
+  import requests
+
+  headers = {'Authorization': f'Bearer {YOUR_API_KEY}'}
+  response = requests.get('https://api.example.com/v1/projects', headers=headers)
+  projects = response.json()
+  print(projects)
+  ```
+</CodeGroup>
+
+## Next Steps
+
+<Columns cols={2}>
+  <Card title="Quickstart Guide" icon="book-open" href="/quickstart">
+    Begin your first project in minutes.
+  </Card>
+  <Card title="Authentication" icon="shield" href="/authentication">
+    Securely manage API access.
+  </Card>
+  <Card title="Changelog" icon="git-branch" href="/changelog">
+    Stay updated with our latest features.
+  </Card>
+</Columns>
+
+<Expandable title="Our Vision in Detail" default-open="false">
+  CodeNicely envisions a startup ecosystem where technical barriers dissolve. We invest in your success with mentorship and resources beyond code.
+</Expandable>

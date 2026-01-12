@@ -1,0 +1,114 @@
+---
+title: Frequently Asked Questions
+description: Find answers to common inquiries about working with CodeNicely, including timelines, costs, and collaboration expectations.
+---
+
+## Project Timelines
+
+CodeNicely tailors timelines to your startup's needs, from wireframing to full deployment. Most projects span 4-12 weeks depending on scope.
+
+<ExpandableGroup>
+  <Expandable title="How long does a typical MVP take?" default-open="true">
+    Building a minimum viable product (MVP) usually takes 6-8 weeks. This includes wireframing (1 week), prototyping (2 weeks), development (3 weeks), and testing (1-2 weeks). You receive weekly updates to stay aligned.
+  </Expandable>
+  <Expandable title="What factors influence project duration?">
+    Scope changes, feedback loops, and third-party integrations can extend timelines. We mitigate this with agile sprints and clear milestones. Complex features like real-time chat add 1-2 weeks.
+  </Expandable>
+  <Expandable title="Can you accelerate the process?">
+    Yes, for urgent projects, we offer a fast-track option reducing MVP time to 4 weeks by prioritizing core features and using pre-built components.
+  </Expandable>
+</ExpandableGroup>
+
+<Callout kind="tip">
+  Share your deadline early during discovery calls to customize the timeline.
+</Callout>
+
+## Pricing and Payment Structures
+
+Transparent pricing ensures you know costs upfront. We quote based on project scope, not hourly rates.
+
+<ExpandableGroup>
+  <Expandable title="How do you determine pricing?" default-open="true">
+    Fixed-price quotes start at $15,000 for MVPs, scaling to $50,000+ for full products. Factors include features, design complexity, and platform (web/mobile).
+  </Expandable>
+  <Expandable title="What payment terms apply?">
+    30% upfront, 40% at prototype approval, 30% on delivery. Monthly installments available for longer projects. No hidden fees.
+  </Expandable>
+  <Expandable title="Are there discounts for startups?">
+    Early-stage startups qualify for 15% off first projects. Equity deals considered for high-potential ideas.
+  </Expandable>
+</ExpandableGroup>
+
+## Team Collaboration Tools
+
+We use modern tools for seamless communication. You access shared dashboards from day one.
+
+<Tabs>
+  <Tab title="Daily Standups" icon="users">
+    Join Slack channels for real-time updates. Example invite:
+    
+    ```
+    slack://channel?team=T01234567&id=C03D4E5F6G7
+    ```
+  </Tab>
+  <Tab title="Project Tracking" icon="bar-chart">
+    Track progress in Linear. Assign tasks like this:
+    
+    ```javascript
+    // Example API integration for status updates
+    const updateTask = async (taskId, status) => {
+      await fetch(`https://api.linear.app/graphql`, {
+        method: 'POST',
+        headers: { 'Authorization': 'Bearer YOUR_TOKEN' },
+        body: JSON.stringify({
+          query: `mutation { issueUpdate(id: "${taskId}" state: { name: "${status}" }) { success } }`
+        })
+      });
+    };
+    ```
+  </Tab>
+  <Tab title="Design Reviews" icon="monitor">
+    Review prototypes in Figma. Share links for feedback.
+  </Tab>
+</Tabs>
+
+## Intellectual Property Rights
+
+Your ideas stay yours. We prioritize clear ownership.
+
+<ExpandableGroup>
+  <Expandable title="Who owns the code and designs?" default-open="true">
+    You own all deliverables upon final payment. We transfer full IP rights, including source code via GitHub.
+  </Expandable>
+  <Expandable title="What about pre-existing CodeNicely code?">
+    Open-source libraries are disclosed upfront. Custom code is 100% yours.
+  </Expandable>
+</ExpandableGroup>
+
+## Customization Options
+
+Tailor services to your vision.
+
+<Steps>
+  <Step title="Discovery Call" icon="phone">
+    Discuss your idea and requirements.
+  </Step>
+  <Step title="Proposal Review" icon="file-text">
+    Choose add-ons like SEO or analytics.
+  </Step>
+  <Step title="Kickoff" icon="rocket">
+    Customized roadmap ready.
+  </Step>
+</Steps>
+
+<Columns cols={3}>
+  <Card title="Introduction" icon="book-open" href="/introduction">
+    Learn about CodeNicely services.
+  </Card>
+  <Card title="Quickstart" icon="zap" href="/quickstart">
+    Start your project today.
+  </Card>
+  <Card title="Contact Us" icon="mail" href="/contact">
+    Schedule a free consultation.
+  </Card>
+</Columns>

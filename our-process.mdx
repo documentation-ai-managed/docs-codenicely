@@ -1,0 +1,157 @@
+---
+title: Our Development Process
+description: Explore CodeNicely's structured approach to software development, covering wireframing, prototyping, coding, testing, and deployment for startup success.
+---
+
+## Overview
+
+CodeNicely follows a proven five-phase development process tailored for startups. You start with your idea, and we guide you through wireframing, prototyping, full-stack development, rigorous testing, and seamless deployment. This structured approach minimizes risks, accelerates time-to-market, and ensures your product scales with your business.
+
+<Callout kind="info">
+Our process is iterative—you provide feedback at every phase to align the product with your vision.
+</Callout>
+
+## Key Phases at a Glance
+
+<Columns cols={3}>
+  <Card title="Wireframing & UI/UX" icon="layout" href="#wireframing">
+    Create low-fidelity designs to map user flows and establish visual foundations.
+  </Card>
+  <Card title="Prototyping & Iteration" icon="zap" href="#prototyping">
+    Build interactive prototypes for rapid feedback and refinements.
+  </Card>
+  <Card title="Full-Stack Development" icon="code" href="#development">
+    Implement robust front-end and back-end features with modern tech stacks.
+  </Card>
+  <Card title="Quality Assurance" icon="bug" href="#testing">
+    Comprehensive testing to ensure reliability and performance.
+  </Card>
+  <Card title="Deployment & Support" icon="rocket" href="#deployment">
+    Launch securely with ongoing maintenance and scaling support.
+  </Card>
+</Columns>
+
+```mermaid
+graph TD
+    A[Your Idea] --> B[Wireframing]
+    B --> C[Prototyping]
+    C --> D[Development]
+    D --> E[Testing]
+    E --> F[Deployment]
+    F --> G[Post-Launch Support]
+    G --> H[Success]
+```
+
+## Step-by-Step Process
+
+Follow these steps as we collaborate to build your product.
+
+<Steps>
+  <Step title="1. Wireframing & UI/UX Design" icon="layout">
+    We begin by understanding your requirements. Our designers create wireframes using tools like Figma to outline layouts, user journeys, and key screens.
+
+    <Image
+      src="https://via.placeholder.com/800x400/52de84/ffffff?text=Wireframe+Example"
+      alt="Sample wireframe layout for a startup dashboard"
+      width="800"
+      height="400"
+    />
+
+    Review and approve these blueprints before moving forward.
+  </Step>
+
+  <Step title="2. Prototyping & Iteration" icon="zap">
+    Transform wireframes into clickable prototypes. Test usability early to catch issues.
+
+    <Tabs>
+      <Tab title="Figma Prototype" icon="monitor">
+        Import wireframes and add interactions for realistic user testing.
+      </Tab>
+      <Tab title="React Prototype" icon="code">
+        Build a lightweight version:
+
+````jsx
+import React, { useState } from 'react';
+
+function LoginForm() {
+  const [email, setEmail] = useState('');
+  return (
+    <form>
+      <input
+        type="email"
+        value={email}
+        onChange={(e) => setEmail(e.target.value)}
+        placeholder="Enter your email"
+      />
+      <button type="submit">Sign In</button>
+    </form>
+  );
+}
+````
+
+      </Tab>
+    </Tabs>
+
+    Iterate based on your feedback—typically 2-3 rounds.
+  </Step>
+
+  <Step title="3. Full-Stack Development" icon="code">
+    Code the production-ready application. We use React for front-end, Node.js/Express for back-end, and PostgreSQL for data.
+
+    <CodeGroup tabs="Front-end,Back-end">
+```javascript
+// Front-end: User dashboard component
+import React from 'react';
+const Dashboard = ({ users }) => (
+  <div>
+    <h2>Active Users: {users.length}</h2>
+    {users.map(user => <div key={user.id}>{user.name}</div>)}
+  </div>
+);
+```
+
+```javascript
+// Back-end: API endpoint
+app.get('/api/users', async (req, res) => {
+  const users = await db.query('SELECT * FROM users');
+  res.json(users.rows);
+});
+```
+    </CodeGroup>
+  </Step>
+
+  <Step title="4. Quality Assurance & Testing" icon="bug">
+    Run unit, integration, and end-to-end tests. We aim for `{>95%}` code coverage.
+
+    <Expandable title="Common Test Types" default-open="true">
+      - **Unit Tests**: Jest for individual functions
+      - **E2E Tests**: Cypress for user flows
+      - **Performance**: Lighthouse audits
+    </Expandable>
+
+    <Callout kind="tip">
+      Fix issues here prevents costly post-launch changes.
+    </Callout>
+  </Step>
+
+  <Step title="5. Deployment & Post-Launch Support" icon="rocket">
+    Deploy to Vercel or AWS with CI/CD pipelines. Monitor with tools like Sentry.
+
+    We provide 30 days of free support, then optional maintenance plans.
+  </Step>
+</Steps>
+
+## Best Practices for Collaboration
+
+- Share feedback weekly via shared docs.
+- Use GitHub for version control—access your repo from day one.
+- Track progress in our project dashboard at `https://dashboard.codenicely.com`.
+
+<Columns cols={2}>
+  <Card title="Next: Get Started" icon="rocket" href="/quickstart">
+    Launch your project today.
+  </Card>
+  <Card title="Contact Us" icon="message-circle" href="/contact">
+    Schedule a free consultation.
+  </Card>
+</Columns>
